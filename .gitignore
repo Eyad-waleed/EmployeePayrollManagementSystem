@@ -1,0 +1,26 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+epm_project
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+
+# IDE & OS metadata
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

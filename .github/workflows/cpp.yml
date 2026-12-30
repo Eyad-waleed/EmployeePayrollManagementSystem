@@ -1,0 +1,23 @@
+name: C++ Build
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compile with GCC (C++17)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile epm_project.cpp
+        run: g++ -std=c++17 -O2 -Wall -Wextra epm_project.cpp -o epm_project
