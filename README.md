@@ -1,6 +1,23 @@
 # Employee Payroll Management System
 
+[![C++ Build](https://github.com/Eyad-waleed/EmployeePayrollManagementSystem/actions/workflows/cpp.yml/badge.svg)](https://github.com/Eyad-waleed/EmployeePayrollManagementSystem/actions/workflows/cpp.yml)
+[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](#build--run)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 The **Employee Payroll Management System** is a lightweight, file-based C++ application that provides role-based access control for Administrators and Employees. It manages personal data, tracks working hours and monthly attendance, and automates salary calculations based on standard basic pay, overtime bonuses, and tax deductions. All data is persisted locally using text files.
+
+> **Documentation:** A full project report is available in [`Employee Payroll Management System.pdf`](./Employee%20Payroll%20Management%20System.pdf).
+
+## Table of Contents
+
+- [System Architecture](#-system-architecture)
+- [User Roles & Access](#-user-roles--access)
+- [Salary Calculation Logic](#-salary-calculation-logic)
+- [Core Data Structures & Persistence](#-core-data-structures--persistence)
+- [Build & Run](#build--run)
+- [Team Information & Contributions](#-team-information--contributions)
+- [License](#license)
 
 ---
 
@@ -65,6 +82,32 @@ To ensure data is not lost when the program closes, the system utilizes text fil
 
 ---
 
+## Build & Run
+
+No external libraries are required — the project uses only the standard C++ library (`<iostream>`, `<iomanip>`, `<fstream>`, `<limits>`, `<string>`).
+
+```bash
+# Clone the repository
+git clone https://github.com/Eyad-waleed/EmployeePayrollManagementSystem.git
+cd EmployeePayrollManagementSystem
+
+# Compile (Linux / macOS / MinGW on Windows)
+g++ -std=c++17 -O2 epm_project.cpp -o epm_project
+
+# Run from the repository root so the app finds employees.txt, admins.txt, and attendance.txt
+./epm_project        # Linux / macOS
+.\epm_project.exe    # Windows PowerShell
+```
+
+Or with **MSVC** (Developer Command Prompt for Visual Studio):
+
+```cmd
+cl /std:c++17 /EHsc /O2 epm_project.cpp /Fe:epm_project.exe
+epm_project.exe
+```
+
+---
+
 ## 👥 Team Information & Contributions
 
 | Team Member | Student ID | Program | Contributions / Modules Worked On |
@@ -76,3 +119,9 @@ To ensure data is not lost when the program closes, the system utilizes text fil
 | **Ahmed Ayman Fikry Abdelkhalek** | 20251701500 | Cyber security | Employee login and view personal info functions. |
 | **Mostafa Mahmoud Mohamed Alhadidi** | 20251701639 | Artificial intelligence | View salary, view attendance, and delete attendance functions. |
 | **Youssef Mohamed Ibrahim Arnous** | 20251701643 | Artificial intelligence | Storage handling, overall project structure, data validation, and bug fixing. |
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE).
